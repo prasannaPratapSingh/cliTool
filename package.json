@@ -4,7 +4,7 @@
   "description": "Generate Kubernetes manifests from the command line.",
   "main": "index.js",
   "bin": {
-    "kubeforge": "./bin/index.js"
+    "kubeforge": "bin/index.js"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
