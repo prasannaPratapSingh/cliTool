@@ -20,6 +20,10 @@ Instead of manually writing repetitive YAML files, Kubeforge guides you through 
 - Input Validation
 - Fast and Developer Friendly
 
+
+![npm](https://img.shields.io/npm/v/kubeforge)
+![downloads](https://img.shields.io/npm/dm/kubeforge)
+
 ---
 
 ## 📦 Installation
