@@ -14,8 +14,8 @@ import generateingress from '../templates/ingress.js';
 const program = new Command();
 
 program
-    .name("devCli")
-    .description("one cli cmd to setup your kuber folder!")
+    .name("kubegen")
+    .description("One cli cmd to setup your kuber folder 📁!")
     .version("1.0.0");
 
 program
