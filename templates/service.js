@@ -1,5 +1,9 @@
-const generateService = ({ appName, port }) => {
-    return `apiVersion: v1
+const generateService = ({
+  appName,
+  port,
+  serviceType
+}) => {
+  return `apiVersion: v1
 kind: Service
 
 metadata:
@@ -14,9 +18,8 @@ spec:
       port: 80
       targetPort: ${port}
 
-  type: ClusterIP
-`
-}
-
+  type: ${serviceType}
+`;
+};
 
 export default generateService;

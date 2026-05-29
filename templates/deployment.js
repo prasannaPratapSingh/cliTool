@@ -1,5 +1,10 @@
-const generateDeployment = ({ appName, image, port, replicas }) => {
-    return `apiVersion: apps/v1
+const generateDeployment = ({
+  appName,
+  image,
+  port,
+  replicas
+}) => {
+  return `apiVersion: apps/v1
 kind: Deployment
 
 metadata:
@@ -24,7 +29,32 @@ spec:
 
           ports:
             - containerPort: ${port}
-`
-}
 
-export default generateDeployment
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "128Mi"
+
+            limits:
+              cpu: "500m"
+              memory: "512Mi"
+
+          livenessProbe:
+            httpGet:
+              path: /
+              port: ${port}
+
+            initialDelaySeconds: 15
+            periodSeconds: 10
+
+          readinessProbe:
+            httpGet:
+              path: /
+              port: ${port}
+
+            initialDelaySeconds: 5
+            periodSeconds: 5
+`;
+};
+
+export default generateDeployment;
