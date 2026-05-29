@@ -19,7 +19,7 @@ program
     .version("1.0.0");
 
 program
-    .command("express-app")
+    .command("create")
     .description("Generate kubernetes manifest!")
     .action(async () => {
 
